@@ -1,0 +1,39 @@
+# Lines for Kaze's welcome page. One per line: text | who said it (may be left out).
+# Phones look for a new version about once a week. At most 160 characters of text. Lines starting with # are ignored.
+Light as wind.
+Go where the wind takes you.
+Small browser, big internet.
+Curiosity is the best search engine.
+Open a tab. Open a door.
+Less noise, more wind.
+The web is wide. Travel light.
+Look up from the screen once in a while.
+Tomorrow's wind will blow tomorrow. | Japanese saying
+Fall seven times, stand up eight. | Japanese proverb
+Even monkeys fall from trees. | Japanese proverb
+The frog in the well does not know the great sea. | Japanese proverb
+Little by little, it becomes a hill. | Indonesian proverb
+Fortune favours the bold. | Latin proverb
+Make haste slowly. | Latin proverb
+This too shall pass. | Persian saying
+A journey of a thousand miles begins with a single step. | Lao Tzu
+If you do not expect the unexpected, you will not find it. | Heraclitus
+The unexamined life is not worth living. | Socrates, in Plato's Apology
+The wind is rising! We must try to live. | Paul Valéry
+Who has seen the wind? Neither I nor you. | Christina Rossetti
+O Wind, if Winter comes, can Spring be far behind? | Percy Bysshe Shelley
+An old silent pond. A frog jumps in. The sound of water. | Matsuo Bashō
+We are such stuff as dreams are made on. | William Shakespeare, The Tempest
+Not all those who wander are lost. | J. R. R. Tolkien
+Curiouser and curiouser! | Lewis Carroll, Alice in Wonderland
+I am no bird; and no net ensnares me. | Charlotte Brontë, Jane Eyre
+Hope is the thing with feathers that perches in the soul. | Emily Dickinson
+There is no frigate like a book to take us lands away. | Emily Dickinson
+To strive, to seek, to find, and not to yield. | Alfred, Lord Tennyson
+The best way out is always through. | Robert Frost
+Do I dare disturb the universe? | T. S. Eliot
+One must imagine Sisyphus happy. | Albert Camus
+Nothing great was ever achieved without enthusiasm. | Ralph Waldo Emerson
+This world is but a canvas to our imaginations. | Henry David Thoreau
+Well done is better than well said. | Benjamin Franklin
+After all, tomorrow is another day. | Margaret Mitchell, Gone with the Wind
